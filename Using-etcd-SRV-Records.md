@@ -28,3 +28,11 @@ Output
 2013-11-03T19:04:54-08:00 confd[21356]: INFO Target config /tmp/myconf2.conf out of sync
 2013-11-03T19:04:54-08:00 confd[21356]: INFO Target config /tmp/myconf2.conf has been updated 
 ```
+
+By default the `etcd-scheme` will be set to http. If you would like to use https instead use the `-etcd-scheme` flag
+
+```Bash
+confd -onetime -verbose -srv-domain confd.io -etcd-scheme https
+```
+
+Both the SRV domain and etcd scheme and be configured in the confd configuration file. See the [Configuration Guide](https://github.com/kelseyhightower/confd/wiki/Configuration-Guide) for more details.
