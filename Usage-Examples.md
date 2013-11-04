@@ -47,3 +47,5 @@ confd -srv-domain example.com -etcd-scheme https
 ```
 
 confd would connect to the nodes at `["https://etcd0.confd.io:4001", "https://etcd1.confd.io:4001"]`
+
+See [Using etcd SRV Records](https://github.com/kelseyhightower/confd/wiki/Using-etcd-SRV-Records)
