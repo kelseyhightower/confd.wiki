@@ -1,4 +1,4 @@
-By default confd will try and connect to etcd at `http://127.0.0.1:4001`. To connect to a different set of etcd node you can use the `-node` flag on the command line:
+By default confd will try and connect to etcd at `http://127.0.0.1:4001`. To connect to a different set of etcd nodes you can use the `-node` flag on the command line:
 
 ```Bash
 confd -node http://etcd0.example.com:4001 -node http://etcd1.example.com:4001
@@ -11,4 +11,20 @@ etcd_nodes = [
   "http://etcd0.example.com:4001",
   "http://etcd1.example.com:4001",
 ]
+```
+
+As of confd version 0.2.0 you can specify a DNS domain name to query for etcd SRV records:
+
+```Bash
+confd -onetime -verbose -srv-domain confd.io
+```
+
+Output
+```Bash
+2013-11-03T19:04:53-08:00 confd[21356]: INFO SRV domain set to confd.io
+2013-11-03T19:04:53-08:00 confd[21356]: NOTICE Starting confd
+2013-11-03T19:04:53-08:00 confd[21356]: NOTICE etcd nodes set to http://etcd0.confd.io:4001, http://etcd1.confd.io:4001
+2013-11-03T19:04:54-08:00 confd[21356]: INFO /tmp/myconf2.conf has md5sum ae5c061f41de8895b6ef70803de9a455 should be 50d4ce679e1cf13e10cd9de90d258996
+2013-11-03T19:04:54-08:00 confd[21356]: INFO Target config /tmp/myconf2.conf out of sync
+2013-11-03T19:04:54-08:00 confd[21356]: INFO Target config /tmp/myconf2.conf has been updated 
 ```
