@@ -68,3 +68,17 @@ Output:
 2013-11-03T18:00:47-08:00 confd[21294]: INFO Target config /tmp/myconfig.conf out of sync
 2013-11-03T18:00:47-08:00 confd[21294]: INFO Target config /tmp/myconfig.conf has been updated
 ```
+
+The `dest` config should now be in sync with the template resource configuration.
+
+```
+cat /tmp/myconfig.conf
+```
+
+Output:
+``` 
+# This a comment
+[myconfig]
+database_url = db.example.com
+database_user = rob
+```
