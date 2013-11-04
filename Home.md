@@ -1,1 +1,1 @@
-Welcome to the confd wiki!
+Welcome to the confd wiki! Click on the pages tabs for something useful.
