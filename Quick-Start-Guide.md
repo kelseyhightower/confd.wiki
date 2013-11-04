@@ -59,5 +59,9 @@ confd supports two modes of operation, daemon and onetime mode. In daemon mode, 
 Assuming you etcd server is running at http://127.0.0.1:4001 you can run the following command to process the `~/confd/conf.d/myconfig.toml` template resource:
 
 ```
-confd -onetime -node 'http://127.0.0.1:4001' 
+confd -verbose -onetime -node 'http://127.0.0.1:4001' -confdir ~/confd 
+2013-11-03T18:00:47-08:00 confd[21294]: NOTICE Starting confd
+2013-11-03T18:00:47-08:00 confd[21294]: NOTICE etcd nodes set to http://127.0.0.1:4001
+2013-11-03T18:00:47-08:00 confd[21294]: INFO Target config /tmp/myconfig.conf out of sync
+2013-11-03T18:00:47-08:00 confd[21294]: INFO Target config /tmp/myconfig.conf has been updated
 ```
