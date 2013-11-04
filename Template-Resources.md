@@ -6,7 +6,7 @@ Required:
 * `dest` (string) - output file where the template should be rendered.
 * `keys` (array of strings) - An array of etcd keys. Keys will be looked up
   with the configured prefix.
-* `src` (string) - relative path of a [configuration template](https://github.com/kelseyhightower/confd#templates).
+* `src` (string) - relative path of a [configuration template](https://github.com/kelseyhightower/confd/wiki/Templates).
 
 Optional:
 
