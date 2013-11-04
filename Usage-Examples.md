@@ -51,3 +51,15 @@ confd -srv-domain example.com -etcd-scheme https
 confd would connect to the nodes at `["https://etcd0.confd.io:4001", "https://etcd1.confd.io:4001"]`
 
 See [Using etcd SRV Records](https://github.com/kelseyhightower/confd/wiki/Using-etcd-SRV-Records)
+
+### Enable verbose logging.
+
+Sometimes you need more details on what's going. Try running confd in verbose mode.
+
+```Bash
+confd -verbose
+```
+
+You can get even more output with the `-debug` flag.
+
+See [Logging Guide](https://github.com/kelseyhightower/confd/wiki/Logging-Guide)
