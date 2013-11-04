@@ -1,4 +1,13 @@
-Before we begin be sure to [download and install confd](https://github.com/kelseyhightower/confd/wiki/Installation).
+Before we begin be sure to [download and install confd](https://github.com/kelseyhightower/confd/wiki/Installation). 
+
+### Add keys to etcd
+
+This guide assumes you have a working [etcd](https://github.com/coreos/etcd#getting-started) server up and running and the ability to add new keys. Using etcdctl add the following keys and values to etcd:
+
+```
+etcdctl set /myapp/database/url db.example.com
+etcdctl set /myapp/database/user rob
+```
 
 ### Create the confdir
 
@@ -25,8 +34,8 @@ Lets create a simple template resource to manage the `/tmp/myconfig.conf` config
 src = "myconfig.conf.tmpl"
 dest = "/tmp/myconfig.conf"
 keys = [
-  "/database/url",
-  "/database/user",
+  "/myapp/database/url",
+  "/myapp/database/user",
 ]
 ```
 
@@ -39,6 +48,6 @@ Source templates are plain old [Golang text templates](http://golang.org/pkg/tex
 ```
 # This a comment
 [myconfig]
-database_url = {{ .database_url }}
-database_user = {{ .database_user }}
+database_url = {{ .myapp_database_url }}
+database_user = {{ .myapp_database_user }}
 ```
