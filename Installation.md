@@ -21,3 +21,6 @@ Copy the confd binary to a bin directory in your path.
 ```Bash
 sudo mv confd /usr/local/bin/confd
 ```
+
+### Next Steps
+Get up and running with the [Quick Start Guide](https://github.com/kelseyhightower/confd#quick-start).
