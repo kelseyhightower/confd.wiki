@@ -4,10 +4,20 @@ Currently confd ships binaries for OS X and Linux 64bit systems. You can downloa
 
 > Note: You don't need Go installed to use confd unless you plan to build from source.
 
-Download and install confd version 0.2.0 using wget from the command line:
+Download confd version 0.2.0 using wget from the command line:
 
 ```Bash
 wget https://github.com/kelseyhightower/confd/releases/download/v0.2.0/confd_0.2.0_darwin_amd64.zip
+```
+
+Unzip the confd package.
+
+```Bash
 unzip confd_0.2.0_darwin_amd64.zip
+```
+
+Copy the confd binary to a bin directory in your path.
+
+```Bash
 sudo mv confd /usr/local/bin/confd
 ```
