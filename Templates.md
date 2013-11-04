@@ -5,8 +5,7 @@ Templates are written in Go's [`text/template`](http://golang.org/pkg/text/templ
 
 > Etcd keys are treated as paths and automatically transformed into keys for retrieval in templates. Underscores are used in place of forward slashes.  _Values retrived from Etcd are never modified._  
 > For example `/foo/bar` becomes `foo_bar`.
-
-`foo_bar` is accessed as `{{ .foo_bar }}`
+> `foo_bar` is accessed as `{{ .foo_bar }}`
 
 
 Example:  
