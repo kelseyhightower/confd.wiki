@@ -1,5 +1,9 @@
 The confd configuration file is written in [TOML](https://github.com/mojombo/toml)
-and loaded from `/etc/confd/confd.toml` by default.
+and loaded from `/etc/confd/confd.toml` by default. You can specify a different config file location via the `-config-file` command line flag.
+
+```Bash
+confd -config-file ~/confd.toml
+```
 
 > Note: You can use confd without a configuration file. See [Command Line Flags](https://github.com/kelseyhightower/confd/wiki/Command-Line-Flags).
 
