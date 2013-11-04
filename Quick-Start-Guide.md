@@ -13,3 +13,7 @@ You don't have to use the default confdir location. For example you can create t
 ```Bash
 mkdir -p ~/confd/{conf.d,templates}
 ```
+
+### Create a template resource config
+
+Template resources are defined in [TOML](https://github.com/mojombo/toml) config files under the confdir (i.e. ~/confd/conf.d/*.toml). 
