@@ -21,7 +21,6 @@ Template resources are defined in [TOML](https://github.com/mojombo/toml) config
 Lets create a simple template resource to manage the `/tmp/myconfig.conf` configuration file.
 
 ```toml
-# /home/kelseyhightower/confd/conf.d/myconfig.toml
 [template]
 src = "myconfig.conf.tmpl"
 dest = "/tmp/myconfig.conf"
@@ -30,3 +29,5 @@ keys = [
   "/database/username",
 ]
 ```
+
+Save the file under the `confdir` directory, i.e. `~/confd/conf.d/myconfig.toml`
