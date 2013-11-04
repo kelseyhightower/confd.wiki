@@ -4,13 +4,15 @@ The following commands will process all the [template resources](https://github.
 
 The "/production" string will be prefixed to keys when querying etcd at http://127.0.0.1:4001.
 
-```
+```Bash
 confd -interval 30 -prefix '/production' -node 'http://127.0.0.1:4001'
 ```
 
+Note: the prefix will be stripped off key names before they are passed to source templates.
+
 ### Same as above in noop mode
 
-```
+```Bash
 confd -interval 30 -prefix '/production' -node 'http://127.0.0.1:4001' -noop
 ```
 
