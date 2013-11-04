@@ -2,7 +2,7 @@ Before we begin be sure to [download and install confd](https://github.com/kelse
 
 ### Add keys to etcd
 
-This guide assumes you have a working [etcd](https://github.com/coreos/etcd#getting-started) server up and running and the ability to add new keys. Using etcdctl add the following keys and values to etcd:
+This guide assumes you have a working [etcd](https://github.com/coreos/etcd#getting-started) server up and running and the ability to add new keys. Using the `etcdctl` command line tool add the following keys and values to etcd:
 
 ```
 etcdctl set /myapp/database/url db.example.com
