@@ -35,4 +35,4 @@ By default the `etcd-scheme` will be set to http. If you would like to use https
 confd -onetime -verbose -srv-domain confd.io -etcd-scheme https
 ```
 
-Both the SRV domain and etcd scheme and be configured in the confd configuration file. See the [Configuration Guide](https://github.com/kelseyhightower/confd/wiki/Configuration-Guide) for more details.
+Both the SRV domain and etcd scheme can be configured in the confd configuration file. See the [Configuration Guide](https://github.com/kelseyhightower/confd/wiki/Configuration-Guide) for more details.
