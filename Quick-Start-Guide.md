@@ -26,8 +26,19 @@ src = "myconfig.conf.tmpl"
 dest = "/tmp/myconfig.conf"
 keys = [
   "/database/url",
-  "/database/username",
+  "/database/user",
 ]
 ```
 
 Save the file under the `confdir` directory, i.e. `~/confd/conf.d/myconfig.toml`
+
+### Create the source template
+
+Source templates are plain old [Golang text templates](http://golang.org/pkg/text/template/#pkg-overview), and are stored under the `confdir` templates directory. Create the following source template and save it as `~/confd/templates/myconfig.conf.tmpl`
+
+```
+# This a comment
+[myconfig]
+database_url = {{ .database_url }}
+database_user = {{ .database_user }}
+```
