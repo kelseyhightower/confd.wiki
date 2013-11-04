@@ -1,4 +1,4 @@
-## Binary Download
+### Binary Download
 
 Currently confd ships binaries for OS X and Linux 64bit systems. You can download the latest release from [GitHub](https://github.com/kelseyhightower/confd/releases)
 
