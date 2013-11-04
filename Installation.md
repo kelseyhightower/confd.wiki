@@ -2,10 +2,10 @@
 
 Currently confd ships binaries for OS X and Linux 64bit systems. You can download the latest release from [GitHub](https://github.com/kelseyhightower/confd/releases)
 
-Download and install confd version 0.1.2 using wget from the command line:
+Download and install confd version 0.2.0 using wget from the command line:
 
 ```Bash
-wget https://github.com/kelseyhightower/confd/releases/download/v0.1.2/confd_0.1.2_darwin_amd64.zip
-unzip confd_0.1.2_darwin_amd64.zip
+wget https://github.com/kelseyhightower/confd/releases/download/v0.2.0/confd_0.2.0_darwin_amd64.zip
+unzip confd_0.2.0_darwin_amd64.zip
 sudo mv confd /usr/local/bin/confd
 ```
