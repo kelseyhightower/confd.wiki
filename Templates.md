@@ -1,5 +1,5 @@
 Templates define a single application configration template.
-Templates are stored under the `confdir/templates` directory.
+Templates are stored under the `/etc/confd/templates` directory by default.
 
 Templates are written in Go's [`text/template`](http://golang.org/pkg/text/template/). 
 
