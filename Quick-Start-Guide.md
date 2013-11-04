@@ -16,4 +16,17 @@ mkdir -p ~/confd/{conf.d,templates}
 
 ### Create a template resource config
 
-Template resources are defined in [TOML](https://github.com/mojombo/toml) config files under the confdir (i.e. ~/confd/conf.d/*.toml). 
+Template resources are defined in [TOML](https://github.com/mojombo/toml) config files under the confdir (i.e. ~/confd/conf.d/*.toml).
+
+Lets create a simple template resource to manage the `/tmp/myconfig.conf` configuration file.
+
+```TOML
+# /home/kelseyhightower/confd/conf.d/myconfig.toml
+[template]
+src = "myconfig.conf.tmpl"
+dest = "/tmp/myconfig.conf"
+keys = [
+  "/database/url",
+  "/database/username",
+]
+```
