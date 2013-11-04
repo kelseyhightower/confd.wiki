@@ -13,7 +13,7 @@ etcd_nodes = [
 ]
 ```
 
-As of confd version 0.2.0 you can specify a DNS domain name to query for etcd SRV records. Assuming the following SRV records exist:
+As of confd version 0.2.0 you can specify a DNS domain name to query for etcd SRV records via the `-srv-domain` flag. Assuming the following SRV records exist:
 
 ```Bash
  dig SRV _etcd._tcp.confd.io
