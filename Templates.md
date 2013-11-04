@@ -10,7 +10,7 @@ For example `/foo/bar` becomes `foo_bar`.
 
 
 Example:  
-```
+```Bash
 $ etcdctl set /nginx/domain 'example.com'
 $ etcdctl set /nginx/root '/var/www/example_dotcom'
 $ etcdctl set /nginx/worker_processes '2'
@@ -18,7 +18,7 @@ $ etcdctl set /nginx/worker_processes '2'
 
 
 `$ cat /etc/confd/templates/nginx.conf.tmpl`:
-```
+```Text
 worker_processes {{ .nginx_worker_processes }};
 
 server {
@@ -35,7 +35,7 @@ server {
 ```
 
 Will produce `/etc/nginx/nginx.conf`:
-```
+```Text
 worker_processes 2;
 
 server {
