@@ -60,6 +60,6 @@ Sometimes you need more details on what's going. Try running confd in verbose mo
 confd -verbose
 ```
 
-You can get even more output with the `-debug` flag.
+You can get even more output with the `-debug` flag
 
 See [Logging Guide](https://github.com/kelseyhightower/confd/wiki/Logging-Guide)
