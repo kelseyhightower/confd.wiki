@@ -1,5 +1,5 @@
 Template resources are written in TOML and define a single template resource.
-Template resources are stored under the `confdir/conf.d` directory.
+Template resources are stored under the `/etc/confd/conf.d` directory by default.
 
 Required:
 
