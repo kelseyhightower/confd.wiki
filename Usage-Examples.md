@@ -16,6 +16,8 @@ Note: the prefix will be stripped off key names before they are passed to source
 confd -interval 30 -prefix '/production' -node 'http://127.0.0.1:4001' -noop
 ```
 
+See [Noop mode](https://github.com/kelseyhightower/confd/wiki/Noop-mode)
+
 ### Single run without polling
 
 Using default settings run one time and exit.
