@@ -1,0 +1,1 @@
+- [confd-cookbook](https://github.com/rjocoleman/confd-cookbook) 
