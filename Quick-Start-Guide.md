@@ -20,7 +20,7 @@ Template resources are defined in [TOML](https://github.com/mojombo/toml) config
 
 Lets create a simple template resource to manage the `/tmp/myconfig.conf` configuration file.
 
-```TOML
+```toml
 # /home/kelseyhightower/confd/conf.d/myconfig.toml
 [template]
 src = "myconfig.conf.tmpl"
