@@ -1,4 +1,4 @@
-The following commands will process all the [template resources](https://github.com/kelseyhightower/confd#template-resources) found under `/etc/confd/conf.d`.
+The following commands will process all the [template resources](https://github.com/kelseyhightower/confd/wiki/Template-Resources) found under `/etc/confd/conf.d`.
 
 ### Poll the etcd cluster in 30 second intervals
 
