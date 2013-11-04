@@ -60,6 +60,9 @@ Assuming you etcd server is running at http://127.0.0.1:4001 you can run the fol
 
 ```
 confd -verbose -onetime -node 'http://127.0.0.1:4001' -confdir ~/confd 
+```
+Output:
+```
 2013-11-03T18:00:47-08:00 confd[21294]: NOTICE Starting confd
 2013-11-03T18:00:47-08:00 confd[21294]: NOTICE etcd nodes set to http://127.0.0.1:4001
 2013-11-03T18:00:47-08:00 confd[21294]: INFO Target config /tmp/myconfig.conf out of sync
